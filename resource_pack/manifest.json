@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Twilight Wisper - Resource Pack",
+    "description": "Client resources for the Twilight Wisper crossover utility mob.",
+    "uuid": "3f7c5ca5-7ce9-49ac-96f1-ec9d5adf1dd7",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 110]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9812f842-1dbe-4a5f-aa5d-bc4f8e39e2de",
+      "version": [1, 0, 0]
+    }
+  ]
+}

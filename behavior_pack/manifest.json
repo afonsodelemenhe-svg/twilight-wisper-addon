@@ -1,0 +1,26 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Twilight Wisper - Behavior Pack",
+    "description": "Behavior data for the Twilight Wisper crossover utility mob.",
+    "uuid": "b7f9c7aa-96e7-4a29-b8fb-65edfe2dfb10",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 110]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e8c0abf7-7f56-45d7-ae20-5e23eb0f2eb6",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "3f7c5ca5-7ce9-49ac-96f1-ec9d5adf1dd7",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["afonsodelemenhe-svg"]
+  }
+}
